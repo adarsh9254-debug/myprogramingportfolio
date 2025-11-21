@@ -33,6 +33,6 @@ int main() {
         default:
             cout << "Invalid operator!" << endl;
     }
-
+ 
     return 0;
 }
