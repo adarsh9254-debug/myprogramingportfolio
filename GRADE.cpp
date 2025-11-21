@@ -38,6 +38,6 @@ int main() {
     cout << "\n----- Result -----\n";
     cout << "Average Score: " << average << endl;
     cout << "Grade: " << grade << endl;
-
+ 
     return 0;
 }
